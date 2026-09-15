@@ -186,6 +186,7 @@ A curated list of awesome LLM-based agents for code generation, including papers
 - **Cursor** [[Link](https://cursor.com/)]
 - **Tongyi Lingma** [[Link](https://lingma.aliyun.com/)]
 - **Claude Code** [[Link](https://www.anthropic.com/claude-code)]
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
 
 
