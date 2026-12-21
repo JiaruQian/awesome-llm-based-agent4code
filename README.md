@@ -186,6 +186,7 @@ A curated list of awesome LLM-based agents for code generation, including papers
 - **Cursor** [[Link](https://cursor.com/)]
 - **Tongyi Lingma** [[Link](https://lingma.aliyun.com/)]
 - **Claude Code** [[Link](https://www.anthropic.com/claude-code)]
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 
 
