@@ -27,6 +27,7 @@ A curated list of awesome LLM-based agents for code generation, including papers
 - **ToolCoder: Teach Code Generation Models to use API search tools** (2023-05-06) [[Paper](https://arxiv.org/abs/2305.04032)]
 - **Self-Edit: Fault-Aware Code Editor for Code Generation** (2023-05-06) [[Paper](https://arxiv.org/abs/2305.04087)]
 - **Is Self-Repair a Silver Bullet for Code Generation?** (2023-06-16) [[Paper](https://arxiv.org/abs/2306.09896)]
+- **RLTF: Reinforcement Learning from Unit Test Feedback** (2023-07-10) [[Paper](https://arxiv.org/abs/2307.04349)]
 
 - **A Real-World WebAgent with Planning, Long Context Understanding, and Program Synthesis** (2023-07-24) [[Paper](https://arxiv.org/abs/2307.12856)]
 
